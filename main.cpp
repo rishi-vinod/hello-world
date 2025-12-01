@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "Yo bro! C++ is working!" << endl;
+    cout << "Hello World!" << endl;
     return 0;
 }
